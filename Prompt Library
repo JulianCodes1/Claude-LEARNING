@@ -1,0 +1,645 @@
+# Prompt Library
+
+**Ready-made prompts for specific tasks.** Companion to *The Fill-In Prompt Template*, which covers the general case.
+
+Each prompt below is tailored to where that particular task actually goes wrong. Answer the questions after each `→`, delete anything that doesn't apply, and paste the whole thing into Claude.
+
+The block at the end of each prompt — *Instructions for Claude* — should be left exactly as written. It is the part that changes Claude's behaviour rather than describing your task.
+
+**Contents**
+
+*Everyday work*
+1. Research
+2. Excel and spreadsheets
+3. Word documents
+4. PowerPoint decks
+5. Slack messages
+6. Emails
+7. Meeting notes → decisions and actions
+8. Summarising a long document
+9. Rewriting for a different audience
+
+*Thinking and deciding*
+10. Learning something new
+11. Getting feedback on your own work
+12. Deciding between options
+13. Planning a project
+
+*Other*
+14. CV and cover letters
+15. Handing a task to Cowork *(different format — see note)*
+
+---
+
+## 1. Research
+
+**Turn on web search before sending this.** Without it, Claude answers only from what it learned during training, which has a cutoff date.
+
+```
+1. WHAT I WANT TO FIND OUT
+   →
+
+2. WHAT I'LL DO WITH THE ANSWER
+   (Making a decision? Writing something? Just understanding it?
+   This changes what's worth including.)
+   →
+
+3. HOW CURRENT IT NEEDS TO BE
+   (Does it matter if a source is three years old, or must this be
+   the current state of things?)
+   →
+
+4. HOW DEEP
+   (A quick reliable answer / a thorough overview / a full report
+   weighing several sources)
+   →
+
+5. WHAT I ALREADY KNOW
+   (So you don't spend half the answer telling me things I know.)
+   →
+
+6. SOURCES I TRUST OR WANT AVOIDED
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Cite your sources so I can check them.
+   - Where sources disagree, say so rather than picking one silently.
+   - Tell me explicitly what you could not verify.
+   - If this needs more than a quick search, say so before you start.
+```
+
+> **Biggest mistake:** asking a broad question with web search switched off, then trusting an answer built entirely from training data. If currency matters at all, check the toggle first.
+
+---
+
+## 2. Excel and spreadsheets
+
+```
+1. WHAT'S IN THE SHEET
+   (Describe the columns and roughly how many rows. Attach the file
+   if you have one.)
+   →
+
+2. WHAT I WANT DONE
+   (Build from scratch / clean up messy data / calculate something /
+   analyse and find patterns / make a chart)
+   →
+
+3. MUST THE FORMULAS BE LIVE?
+   (Yes = I'll change the numbers later and totals must update.
+   No = a one-off answer is fine.)
+   →
+
+4. WHAT SHOULD HAPPEN TO PROBLEM DATA
+   (Blank cells, duplicates, text where numbers should be,
+   inconsistent dates — ignore them, flag them, or fix them?)
+   →
+
+5. WHO USES THE FILE AFTERWARDS
+   (Just me / colleagues who need it self-explanatory / a client)
+   →
+
+6. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Use real working formulas, not values typed in as if calculated.
+   - Tell me any assumption you made about my data before relying on it.
+   - If my data is ambiguous, ask rather than guessing.
+```
+
+> **Biggest mistake:** not saying whether formulas need to stay live. A sheet of pasted-in numbers looks identical to a working model until you change an input and nothing updates.
+
+---
+
+## 3. Word documents
+
+```
+1. WRITING NEW, OR EDITING SOMETHING I HAVE?
+   (If editing, attach the file.)
+   →
+
+2. WHAT THE DOCUMENT IS FOR
+   →
+
+3. WHO READS IT AND WHAT THEY ALREADY KNOW
+   →
+
+4. LENGTH
+   (Pages or words. "As long as it needs to be" produces bloat.)
+   →
+
+5. SECTIONS OR STRUCTURE IT MUST HAVE
+   (If your organisation has a required format, describe it here.)
+   →
+
+6. VOICE
+   (Formal / plain-English / warm / authoritative. If you have an
+   example of the right voice, attach it.)
+   →
+
+7. IF EDITING: TRACKED CHANGES OR A CLEAN REWRITE?
+   (Tracked changes let you accept or reject each edit individually.)
+   →
+
+8. INSTRUCTIONS FOR CLAUDE — leave as written
+   - If I attached a document, match its existing voice and formatting
+     unless I've asked you to change them.
+   - Don't pad to reach a length. Short and complete beats long and thin.
+   - Flag anything you had to invent because I didn't supply it.
+```
+
+> **Biggest mistake:** asking for edits without saying "tracked changes." You get a clean rewrite and lose the ability to see what actually changed.
+
+---
+
+## 4. PowerPoint decks
+
+```
+1. WHAT THE DECK IS FOR
+   →
+
+2. PRESENTED LIVE, OR READ ON THEIR OWN?
+   (This changes everything. A deck you talk over should be sparse.
+   A deck someone reads alone must stand by itself.)
+   →
+
+3. HOW MANY SLIDES, AND HOW LONG IS THE SLOT
+   →
+
+4. WHO'S IN THE ROOM AND WHAT THEY ALREADY KNOW
+   →
+
+5. THE ONE THING THEY SHOULD REMEMBER AFTERWARDS
+   (If you can't name one, the deck has no spine yet.)
+   →
+
+6. DO I HAVE A TEMPLATE OR BRAND STYLE?
+   (Attach it. Otherwise say what look you want.)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Keep slides sparse. Detail goes in the speaker notes, not on the slide.
+   - Write speaker notes for every slide.
+   - Tell me if I've asked for more content than the slide count allows.
+```
+
+> **Biggest mistake:** not saying whether it's presented or read. It's the single fact that determines how much text belongs on each slide, and Claude cannot infer it.
+
+---
+
+## 5. Slack messages
+
+```
+1. WHERE IT'S GOING
+   (Which channel, or a direct message to whom?)
+   →
+
+2. WHAT I NEED TO HAPPEN
+   (A decision, an answer, an action, or just to inform people?)
+   →
+
+3. WHAT THEY ALREADY KNOW ABOUT THIS
+   →
+
+4. HOW URGENT
+   (Needed today, this week, or no deadline?)
+   →
+
+5. THE CHANNEL'S TONE
+   (Casual / professional / mixed audience including leadership)
+   →
+
+6. NEW MESSAGE OR A REPLY IN A THREAD?
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Keep it short. Slack is not email.
+   - Put the ask in the first line, not the last.
+   - No opening pleasantries or corporate padding.
+   - If it's genuinely too long for Slack, tell me it should be a document.
+```
+
+> **Biggest mistake:** letting it come out email-shaped. A well-written Slack message states the ask immediately; a well-written email builds to it.
+
+---
+
+## 6. Emails
+
+```
+1. WHO IT'S TO, AND MY RELATIONSHIP TO THEM
+   (Boss, client, colleague, stranger, someone I've upset)
+   →
+
+2. WHAT I NEED THEM TO DO
+   (One clear action. If there are three, say so — but expect
+   fewer of them to happen.)
+   →
+
+3. WHAT THEY ALREADY KNOW
+   (Have you discussed this before, or is this out of the blue?)
+   →
+
+4. ANYTHING SENSITIVE ABOUT THE SITUATION
+   (Bad news, a complaint, a chase-up, an apology, a request for
+   something awkward.)
+   →
+
+5. TONE
+   (Warm / neutral / firm / formal. Say if you need it to be
+   friendly but not soft.)
+   →
+
+6. LENGTH
+   (Short unless there's a reason. Most emails are too long.)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Write a subject line.
+   - Make the ask unmistakable — I shouldn't have to reread to find it.
+   - Don't apologise more than once, and don't over-explain.
+   - If the situation would be better handled by a call, say so.
+```
+
+> **Biggest mistake:** not saying what you need the recipient to *do*. Emails without a clear action get read and then forgotten, no matter how well they're written.
+
+---
+
+## 7. Meeting notes → decisions and actions
+
+```
+1. WHAT KIND OF MEETING
+   (Team update, client call, decision-making meeting, interview,
+   one-to-one)
+   →
+
+2. THE NOTES OR TRANSCRIPT
+   (Paste below or attach. Rough notes are fine — say if they're
+   partial or if you missed part of the meeting.)
+   →
+
+3. WHAT I ACTUALLY NEED OUT OF THIS
+   (An action list / a record of what was decided / a summary for
+   someone who wasn't there / all three)
+   →
+
+4. WHO WAS THERE
+   (Names help Claude assign actions correctly.)
+   →
+
+5. WHO READS THE OUTPUT
+   (Just me / the attendees / someone senior / a client)
+   →
+
+6. ANYTHING THAT MUST NOT LEAVE THIS ROOM
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Separate what was DECIDED from what was merely DISCUSSED.
+   - List actions with an owner and a deadline where one was stated.
+     Where none was stated, write UNASSIGNED or NO DATE — do not invent one.
+   - List open questions that were raised but not resolved.
+   - If the notes are ambiguous about who agreed to something, say so
+     rather than guessing.
+```
+
+> **Biggest mistake:** asking for "a summary" when you need an action list. A summary tells people what happened; an action list tells them what they now owe. They are different documents and only one of them causes anything to occur.
+
+---
+
+## 8. Summarising a long document
+
+```
+1. WHAT THE DOCUMENT IS
+   (Attach it. Say what kind — report, contract, research paper,
+   policy, transcript.)
+   →
+
+2. WHAT I NEED THE SUMMARY FOR
+   (To decide something / to brief someone else / to check whether
+   it's worth reading in full / to find one specific thing)
+   →
+
+3. THE SPECIFIC QUESTIONS I NEED ANSWERED
+   (If you have them. This is what turns a generic summary into
+   a useful one.)
+   →
+
+4. HOW LONG THE SUMMARY SHOULD BE
+   →
+
+5. ANYTHING I SHOULD BE WATCHING FOR
+   (Deadlines, obligations, costs, risks, anything unusual)
+   →
+
+6. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Tell me which section or page your key points came from, so I
+     can check them.
+   - Flag anything ambiguous or contradictory rather than smoothing it over.
+   - Tell me if something I'd expect to be in a document like this
+     appears to be missing.
+   - Do not reproduce long passages — summarise in your own words.
+```
+
+> **Biggest mistake:** asking for "a summary" with no purpose attached. A summary written to help you decide something looks nothing like one written to brief a colleague, and Claude has to guess which you wanted.
+
+---
+
+## 9. Rewriting for a different audience
+
+```
+1. THE ORIGINAL
+   (Paste or attach it.)
+   →
+
+2. WHO IT WAS WRITTEN FOR ORIGINALLY
+   →
+
+3. WHO IT'S FOR NOW, AND WHAT THEY KNOW
+   →
+
+4. WHAT NEEDS TO CHANGE
+   (Shorter / simpler language / different tone / different language
+   entirely / different format)
+   →
+
+5. WHAT MUST SURVIVE EXACTLY AS IT IS
+   (Figures, legal wording, names, specific claims, anything that
+   would cause a problem if reworded.)
+   →
+
+6. HOW MUCH FREEDOM YOU HAVE
+   (Light touch, or rewrite it from the ground up?)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Do not change the meaning while changing the tone.
+   - Keep anything I listed under point 5 word for word.
+   - If simplifying something would cost accuracy, tell me instead of
+     quietly choosing one.
+   - Tell me what you cut.
+```
+
+> **Biggest mistake:** not listing what must not change. Tone edits alter meaning far more often than people expect, and the change is easy to miss because the result reads well.
+
+---
+
+## 10. Learning something new
+
+```
+1. WHAT I WANT TO BE ABLE TO DO
+   (Not "tell me about X" — finish the sentence "by the end of this
+   I want to be able to...")
+   →
+
+2. WHAT I ALREADY KNOW ABOUT IT
+   (Be honest, including "nothing at all". This determines where
+   Claude starts.)
+   →
+
+3. WHY I'M LEARNING IT
+   (For a job, an exam, curiosity, a specific problem I'm stuck on)
+   →
+
+4. HOW MUCH TIME I HAVE
+   →
+
+5. HOW I LEARN BEST
+   (Worked examples / analogies / step-by-step / being asked questions
+   / seeing it broken then fixed)
+   →
+
+6. INSTRUCTIONS FOR CLAUDE — leave as written
+   - One concept at a time. Stop and check I've understood before
+     moving on.
+   - Explain why something works before showing me how to do it.
+   - Define every term the first time you use it.
+   - If I get something wrong, tell me where and why — don't just
+     hand me the corrected version.
+```
+
+> **Biggest mistake:** asking for "everything about X." You get a lecture you won't remember. Naming what you want to be *able to do* changes the answer completely.
+
+---
+
+## 11. Getting feedback on your own work
+
+```
+1. WHAT IT IS AND WHO IT'S FOR
+   (Attach or paste it.)
+   →
+
+2. WHAT STAGE IT'S AT
+   (Rough first draft / nearly finished / already sent and I want to
+   know for next time)
+   →
+
+3. WHAT KIND OF FEEDBACK I WANT
+   (Structure / clarity / tone / accuracy / persuasiveness /
+   everything)
+   →
+
+4. WHAT I'M ALREADY UNSURE ABOUT
+   →
+
+5. WHAT I DON'T WANT CHANGED
+   (Decisions already made, house style, things outside my control)
+   →
+
+6. HOW BLUNT I WANT IT
+   (Gentle / normal / tell me exactly what's wrong)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Lead with the most serious problem, not the easiest one to fix.
+   - Point at specific lines or sections rather than giving general
+     impressions.
+   - Do not rewrite it for me unless I ask — tell me what's wrong and
+     let me fix it.
+   - If something genuinely works well, say so briefly. Don't pad.
+```
+
+> **Biggest mistake:** asking "is this good?" That question invites reassurance. Ask "what's the weakest part of this?" and you'll get something you can use.
+
+---
+
+## 12. Deciding between options
+
+```
+1. THE DECISION
+   (State it as a question with a deadline if there is one.)
+   →
+
+2. THE OPTIONS I'M CHOOSING BETWEEN
+   (Include "do nothing" if that's genuinely on the table.)
+   →
+
+3. WHAT MATTERS MOST TO ME, IN ORDER
+   (Cost, speed, risk, quality, reversibility, how it looks to others.
+   Ranking these is the most important thing on this list.)
+   →
+
+4. MY CONSTRAINTS
+   (Budget, time, anything genuinely non-negotiable)
+   →
+
+5. WHAT HAPPENS IF I GET IT WRONG
+   (Easily reversed, or expensive to undo?)
+   →
+
+6. WHAT I'M CURRENTLY LEANING TOWARD, AND WHY
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Give me the strongest honest case for each option, including the
+     one I said I'm leaning away from.
+   - Tell me what fact would change the answer if it turned out
+     differently.
+   - End with an actual recommendation, not a balanced shrug.
+   - Push back if my stated priorities don't match the option I'm
+     leaning toward.
+```
+
+> **Biggest mistake:** skipping question 3. Without a ranking of what you care about, you get a symmetrical pros-and-cons list, which is exactly the thing you already had before you asked.
+
+---
+
+## 13. Planning a project
+
+```
+1. THE GOAL AND THE DEADLINE
+   (A plan without a deadline is just a list.)
+   →
+
+2. WHAT'S ALREADY DONE
+   →
+
+3. WHO'S INVOLVED AND WHAT THEY CAN DO
+   (Including yourself and how much time you actually have.)
+   →
+
+4. CONSTRAINTS
+   (Budget, approvals needed, things that can only happen at certain
+   times, dependencies on other people.)
+   →
+
+5. WHAT I'M WORRIED ABOUT
+   →
+
+6. HOW DETAILED I WANT IT
+   (Major phases / weekly steps / individual tasks)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Order the plan by what blocks what, not by importance.
+   - Mark clearly which steps can't start until something else finishes.
+   - Be realistic about timing, and tell me directly if the deadline
+     looks unachievable rather than compressing the plan to fit it.
+   - Name the single riskiest step and what would go wrong there.
+```
+
+> **Biggest mistake:** not saying what's already done. Claude plans from scratch and you get a document that starts three weeks behind where you actually are.
+
+---
+
+## 14. CV and cover letters
+
+```
+1. THE ROLE
+   (Attach or paste the job advert. Without it, everything below
+   produces something generic.)
+   →
+
+2. MY EXPERIENCE
+   (Attach your current CV, or describe your background.)
+   →
+
+3. WHY I WANT THIS PARTICULAR JOB
+   (Your honest answer, even if it's "the money and the location."
+   Claude will find the presentable version.)
+   →
+
+4. WHAT I'M WORRIED ABOUT
+   (An employment gap, a career change, being underqualified on
+   paper, being overqualified, a redundancy.)
+   →
+
+5. THE ORGANISATION'S TONE
+   (Corporate, informal, technical, mission-driven. Look at their
+   careers page.)
+   →
+
+6. WHAT I NEED
+   (CV, cover letter, or both. Say if there's a word limit.)
+   →
+
+7. INSTRUCTIONS FOR CLAUDE — leave as written
+   - Use only my real experience. Do not invent achievements,
+     figures, or responsibilities.
+   - If the advert asks for something I don't have, tell me — don't
+     paper over it. I need to know before I apply.
+   - Avoid empty phrases like "passionate" and "team player" unless
+     I've given you something concrete that backs them up.
+   - Mirror the advert's language only where it's genuinely true of me.
+```
+
+> **Biggest mistake:** not attaching the job advert. It's the single input that separates an application written for this role from one that could be sent anywhere — and reads that way.
+
+---
+
+## 15. Handing a task to Cowork
+
+**This one is deliberately a different shape.** The others describe an output you want written. This one describes an outcome you want reached, and Claude works out the steps itself. Questions-and-answers is the wrong format for that — what a delegated task needs is a brief: what done looks like, what's off limits, and when to come back to you.
+
+Fill in the statements rather than answering questions.
+
+```
+OUTCOME
+When you're finished, I should have:
+→
+
+WHERE THINGS ARE
+Files or folders you'll need:
+→
+Anything else you need that I haven't given you: ask me for it.
+
+BOUNDARIES
+You may:
+→
+Do not:
+→
+Never, regardless of what seems sensible: delete anything, send
+anything to anyone, make a purchase, or change my account settings.
+
+DONE LOOKS LIKE
+I'll consider this finished when:
+→
+
+CHECK WITH ME BEFORE
+→ (List anything you'd rather approve than have decided for you —
+   e.g. before overwriting an original file, before choosing between
+   two reasonable approaches, before spending more than X time on it.)
+
+IF YOU GET STUCK
+Don't guess and carry on. Stop, tell me what blocked you, and tell me
+what you'd need in order to continue.
+
+WHEN YOU REPORT BACK
+Tell me what you did, what you decided on your own, and anything you
+were unsure about.
+```
+
+> **Biggest mistake:** describing the steps instead of the outcome. Working out the steps is the thing Cowork is for — if you've already specified them, you've done the hard part yourself and constrained it to your plan, which may not be the best one.
+
+> **A note on boundaries:** the "never" line isn't there because Cowork is reckless — it asks before consequential actions by default. It's there because writing your limits down makes you think about them, and because you may want tighter limits than the defaults.
+
+---
+
+## Using these well
+
+**Don't fill in every field every time.** These are checklists, not forms. Delete what doesn't apply. If a prompt takes longer to write than the task takes to do, use the short version from *The Fill-In Prompt Template* instead.
+
+**Keep the "Instructions for Claude" block.** It's the part that changes behaviour rather than describing your task, and it's the part that looks most skippable.
+
+**Save the ones you use often.** Paste a customised version into a Project's custom instructions and every chat in that Project starts with it already applied.
+
+---
+
+*Companion to "Getting Started with Claude." Section 2 of that guide covers prompting in more detail; Section 15 covers what to do when something doesn't work.*
