@@ -1,0 +1,153 @@
+# The Fill-In Prompt Template
+
+**A reusable starting point for getting good results from Claude.**
+
+---
+
+## How to use this
+
+1. Copy the template below.
+2. Answer the questions after each `→`. Write in plain language — full sentences are not required.
+3. Delete any question that doesn't apply to your task.
+4. Paste the whole thing — questions and all — into Claude and send it.
+
+You do **not** need to tidy your answers into a paragraph. Claude reads the filled-in worksheet exactly as it is.
+
+> **A realistic expectation:** no template makes results perfect first time. What this does is remove the guesswork that causes most poor first answers. You will still go back and forth — that part is normal and is not a sign you did it wrong.
+
+---
+
+## THE TEMPLATE (full version)
+
+Use this when the task actually matters — a document you'll send, a decision you'll act on, work you'd have to redo.
+
+```
+1. WHO I AM AND WHAT I'M WORKING ON
+   Who are you in this situation, and what is this part of?
+   →
+
+2. WHAT I WANT
+   Describe the one thing you want made or done.
+   (One thing. If you have three, send three separate requests.)
+   →
+
+3. WHAT I'M GIVING YOU TO WORK FROM
+   Attached files? Text pasted below? Or nothing — start from scratch?
+   →
+
+4. WHO IT'S FOR
+   Who will read or use the result, and what do they already know?
+   →
+
+5. WHAT IT SHOULD LOOK LIKE
+   How long?
+   →
+   What structure? (prose / bullet points / table / numbered steps / a document)
+   →
+   What tone? (formal / friendly / direct / plain-English / technical)
+   →
+
+6. WHAT IT MUST INCLUDE OR AVOID
+   Must include:
+   →
+   Must avoid:
+   →
+
+7. HOW I'LL KNOW IT'S RIGHT
+   Finish this sentence: "This is right if..."
+   →
+
+8. INSTRUCTIONS FOR CLAUDE — leave this part exactly as it is
+   - If anything above is unclear or missing, ask me before you start.
+   - If this is a big task, show me your plan first and wait for my go-ahead.
+   - When you're finished, tell me anything you had to guess at.
+```
+
+---
+
+## THE SHORT VERSION
+
+For everyday small tasks, where the full template is more work than the task itself:
+
+```
+I want [what you want].
+It's for [who will read or use it].
+Make it [how long, what format, what tone].
+If anything's unclear, ask me before you start.
+```
+
+That's four lines and it covers roughly 80% of the value.
+
+---
+
+## Why each question is there
+
+Every question exists because leaving it out causes a specific, predictable failure.
+
+| Question | What goes wrong without it |
+|---|---|
+| **1. Who I am** | Claude pitches at the wrong level — too basic or too technical. |
+| **2. What I want** | Three requests bundled into one produce a shallow answer to each. |
+| **3. What I'm giving you** | Claude invents plausible details instead of using your real ones. |
+| **4. Who it's for** | Correct content, wrong register. Common with anything client-facing. |
+| **5. What it looks like** | You get four paragraphs when you wanted a table. |
+| **6. Must include / avoid** | The one non-negotiable detail gets left out. |
+| **7. How I'll know it's right** | The most useful question — writing this sentence often reveals you hadn't decided what you wanted. That, not the wording of the prompt, is usually the real problem. |
+| **8. Instructions for Claude** | Without it, Claude guesses silently instead of asking. This is the block most people delete, and the one that saves the most wasted work. |
+
+---
+
+## A worked example
+
+**Before — a typical first attempt:**
+
+```
+Can you help me write something for our new customers?
+```
+
+**After — the short version filled in:**
+
+```
+I want a welcome email for customers who just signed up for our
+gardening subscription box.
+It's for first-time subscribers who haven't received a box yet and
+may be nervous they've wasted their money.
+Make it about 150 words, warm but not gushing, with a clear line
+about when their first box ships.
+If anything's unclear, ask me before you start.
+```
+
+The second version takes about forty seconds longer to write and typically saves three rounds of corrections.
+
+---
+
+## Making it your own
+
+The template is a starting point, not a fixed form. Two ways to adapt it:
+
+- **Hard-code the answers that never change.** If you always write for the same audience in the same voice, fill those in permanently and stop retyping them.
+- **Put it somewhere it reuses itself.** Paste your customised version into a Project's custom instructions, and every chat inside that Project starts with it already applied — no copying at all. If you repeat a specific format often, a Skill does the same job automatically.
+
+---
+
+## When *not* to use this
+
+Reaching for the template every time turns into a ritual that costs more than it returns. Skip it for:
+
+- Quick factual questions — *"what's the capital of Peru?"*
+- Follow-ups inside a conversation that already has the context
+- Anything where you'd genuinely rather just see what Claude comes back with first
+
+For a short question, just ask the short question.
+
+---
+
+## Three mistakes people make with it
+
+1. **Filling in all seven sections for a two-minute task.** Use the short version. The full one is for work that matters.
+2. **Deleting section 8.** It looks like boilerplate. It's the part that converts a bad guess into a question.
+3. **Writing "make it good" under section 7.** If you can't say what "right" looks like, Claude can't either. That's worth a moment's thought before sending, not after.
+
+---
+
+*Companion to "Getting Started with Claude." Section 2 of that guide covers prompting in more detail.*
